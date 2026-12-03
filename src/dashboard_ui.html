@@ -657,7 +657,19 @@ document.querySelectorAll("nav a").forEach((a) => a.addEventListener("click", (e
   show(a.dataset.v, a.dataset.t);
 }));
 
-fetch("/api/report").then((r) => r.json()).then(render).catch((e) => { $("d-log").textContent = "Không tải được dữ liệu: " + e.message; });
+fetch("/api/report").then((r) => r.json()).then((data) => {
+  render(data);
+  const qs = new URLSearchParams(window.location.search);
+  const tab = qs.get("tab");
+  if (tab) {
+    const link = document.querySelector(`nav a[data-v="${tab}"]`);
+    if (link) {
+      document.querySelectorAll("nav a").forEach((x) => x.classList.remove("active"));
+      link.classList.add("active");
+      show(link.dataset.v, link.dataset.t);
+    }
+  }
+}).catch((e) => { $("d-log").textContent = "Không tải được dữ liệu: " + e.message; });
 </script>
 </body>
 </html>

@@ -1,89 +1,89 @@
 {
     "engine": "PySpark DataFrame Engine (local[*])",
-    "last_run_timestamp": "2026-11-07 18:48:56",
-    "raw_row_count": 50000,
-    "clean_row_count": 43922,
-    "removed_invalid_or_dup_rows": 6078,
+    "last_run_timestamp": "2026-11-23 13:16:41",
+    "raw_row_count": 200000,
+    "clean_row_count": 175773,
+    "removed_invalid_or_dup_rows": 24227,
     "error_breakdown": {
-        "duplicate_rows": 2023,
-        "null_rows": 2040,
-        "outlier_negative_rows": 1262,
-        "invalid_date_rows": 753
+        "duplicate_rows": 8039,
+        "null_rows": 8138,
+        "outlier_negative_rows": 5035,
+        "invalid_date_rows": 3015
     },
-    "clean_percentage": 87.84,
-    "bronze_csv_size_kb": 4799.51,
-    "bronze_csv_size_mb": 4.69,
-    "silver_parquet_size_kb": 1491.37,
-    "silver_parquet_size_mb": 1.46,
-    "storage_saving_percent": 68.93,
-    "processing_time_sec": 0.95,
+    "clean_percentage": 87.89,
+    "bronze_csv_size_kb": 19194.19,
+    "bronze_csv_size_mb": 18.74,
+    "silver_parquet_size_kb": 5947.62,
+    "silver_parquet_size_mb": 5.81,
+    "storage_saving_percent": 69.01,
+    "processing_time_sec": 4.774,
     "stage_timings": {
-        "read_and_clean_sec": 0.575,
-        "parquet_write_sec": 0.363,
-        "sql_aggregation_ms": 0.51,
-        "avg_latency_us_per_row": 18.99
+        "read_and_clean_sec": 2.669,
+        "parquet_write_sec": 1.83,
+        "sql_aggregation_ms": 2.3,
+        "avg_latency_us_per_row": 23.87
     },
-    "throughput_rows_per_sec": 52654,
+    "throughput_rows_per_sec": 41892,
     "partitions": [
         {
             "partition": "year=2025/month=01",
-            "row_count": 3743,
-            "size_kb": 127.02
+            "row_count": 15140,
+            "size_kb": 512.22
         },
         {
             "partition": "year=2025/month=02",
-            "row_count": 3381,
-            "size_kb": 114.74
+            "row_count": 13449,
+            "size_kb": 454.65
         },
         {
             "partition": "year=2025/month=03",
-            "row_count": 3725,
-            "size_kb": 126.45
+            "row_count": 14785,
+            "size_kb": 500.78
         },
         {
             "partition": "year=2025/month=04",
-            "row_count": 3487,
-            "size_kb": 118.48
+            "row_count": 14319,
+            "size_kb": 484.77
         },
         {
             "partition": "year=2025/month=05",
-            "row_count": 3769,
-            "size_kb": 127.97
+            "row_count": 15004,
+            "size_kb": 507.95
         },
         {
             "partition": "year=2025/month=06",
-            "row_count": 3550,
-            "size_kb": 120.73
+            "row_count": 14401,
+            "size_kb": 487.35
         },
         {
             "partition": "year=2025/month=07",
-            "row_count": 3815,
-            "size_kb": 129.57
+            "row_count": 15074,
+            "size_kb": 509.95
         },
         {
             "partition": "year=2025/month=08",
-            "row_count": 3699,
-            "size_kb": 125.7
+            "row_count": 15018,
+            "size_kb": 508.12
         },
         {
             "partition": "year=2025/month=09",
-            "row_count": 3623,
-            "size_kb": 123.09
+            "row_count": 14306,
+            "size_kb": 483.99
         },
         {
             "partition": "year=2025/month=10",
-            "row_count": 3721,
-            "size_kb": 126.29
+            "row_count": 14911,
+            "size_kb": 504.38
         },
         {
             "partition": "year=2025/month=11",
-            "row_count": 3670,
-            "size_kb": 124.52
+            "row_count": 14435,
+            "size_kb": 488.33
         },
         {
             "partition": "year=2025/month=12",
-            "row_count": 3739,
-            "size_kb": 126.81
+            "row_count": 14931,
+            "size_kb": 505.13
         }
     ],
     "before_samples": [
@@ -417,178 +417,178 @@
     "gold_kpi_by_category": [
         {
             "category": "Sports",
-            "total_orders": 3682,
-            "total_items_sold": 20345,
-            "total_revenue": 15516005.42,
-            "avg_order_value": 4214.02
-        },
-        {
-            "category": "Home & Living",
-            "total_orders": 3696,
-            "total_items_sold": 20246,
-            "total_revenue": 15257233.15,
-            "avg_order_value": 4128.04
-        },
-        {
-            "category": "Beauty",
-            "total_orders": 3709,
-            "total_items_sold": 20216,
-            "total_revenue": 15218810.9,
-            "avg_order_value": 4103.21
+            "total_orders": 14710,
+            "total_items_sold": 81010,
+            "total_revenue": 61438926.01,
+            "avg_order_value": 4176.68
         },
         {
             "category": "Electronics",
-            "total_orders": 3672,
-            "total_items_sold": 20202,
-            "total_revenue": 15182118.19,
-            "avg_order_value": 4134.56
+            "total_orders": 14759,
+            "total_items_sold": 81341,
+            "total_revenue": 61178597.21,
+            "avg_order_value": 4145.17
         },
         {
             "category": "Fashion",
-            "total_orders": 3686,
-            "total_items_sold": 20256,
-            "total_revenue": 15049135.25,
-            "avg_order_value": 4082.78
+            "total_orders": 14749,
+            "total_items_sold": 81430,
+            "total_revenue": 61047747.81,
+            "avg_order_value": 4139.11
+        },
+        {
+            "category": "Beauty",
+            "total_orders": 14647,
+            "total_items_sold": 80503,
+            "total_revenue": 60871345.99,
+            "avg_order_value": 4155.89
         },
         {
             "category": "Books",
-            "total_orders": 3561,
-            "total_items_sold": 19678,
-            "total_revenue": 14831636.74,
-            "avg_order_value": 4165.02
+            "total_orders": 14642,
+            "total_items_sold": 80657,
+            "total_revenue": 60638981.33,
+            "avg_order_value": 4141.44
+        },
+        {
+            "category": "Home & Living",
+            "total_orders": 14523,
+            "total_items_sold": 79930,
+            "total_revenue": 60275885.62,
+            "avg_order_value": 4150.37
         }
     ],
     "gold_kpi_by_city": [
         {
-            "city": "Can Tho",
-            "total_orders": 8855,
-            "completed_orders": 4488,
-            "cancelled_orders": 1433,
-            "completion_rate_pct": 50.68,
-            "total_revenue": 18553987.65,
-            "avg_order_value": 4134.13
-        },
-        {
-            "city": "Ho Chi Minh",
-            "total_orders": 8818,
-            "completed_orders": 4340,
-            "cancelled_orders": 1506,
-            "completion_rate_pct": 49.22,
-            "total_revenue": 18282216.23,
-            "avg_order_value": 4212.49
-        },
-        {
             "city": "Ha Noi",
-            "total_orders": 8651,
-            "completed_orders": 4386,
-            "cancelled_orders": 1376,
-            "completion_rate_pct": 50.7,
-            "total_revenue": 18254457.33,
-            "avg_order_value": 4161.98
+            "total_orders": 35186,
+            "completed_orders": 17767,
+            "cancelled_orders": 5825,
+            "completion_rate_pct": 50.49,
+            "total_revenue": 73581498.57,
+            "avg_order_value": 4141.47
         },
         {
             "city": "Da Nang",
-            "total_orders": 8768,
-            "completed_orders": 4341,
-            "cancelled_orders": 1442,
-            "completion_rate_pct": 49.51,
-            "total_revenue": 18001116.72,
-            "avg_order_value": 4146.77
+            "total_orders": 35078,
+            "completed_orders": 17545,
+            "cancelled_orders": 5797,
+            "completion_rate_pct": 50.02,
+            "total_revenue": 73552368.2,
+            "avg_order_value": 4192.21
+        },
+        {
+            "city": "Can Tho",
+            "total_orders": 35370,
+            "completed_orders": 17773,
+            "cancelled_orders": 5873,
+            "completion_rate_pct": 50.25,
+            "total_revenue": 73002238.03,
+            "avg_order_value": 4107.48
+        },
+        {
+            "city": "Ho Chi Minh",
+            "total_orders": 35139,
+            "completed_orders": 17386,
+            "cancelled_orders": 5949,
+            "completion_rate_pct": 49.48,
+            "total_revenue": 72693082.58,
+            "avg_order_value": 4181.13
         },
         {
             "city": "Hai Phong",
-            "total_orders": 8830,
-            "completed_orders": 4451,
-            "cancelled_orders": 1426,
-            "completion_rate_pct": 50.41,
-            "total_revenue": 17963161.72,
-            "avg_order_value": 4035.76
+            "total_orders": 35000,
+            "completed_orders": 17559,
+            "cancelled_orders": 5832,
+            "completion_rate_pct": 50.17,
+            "total_revenue": 72622296.59,
+            "avg_order_value": 4135.9
         }
     ],
     "gold_kpi_by_month": [
         {
             "year_month": "2025-01",
-            "total_orders": 1876,
-            "total_items_sold": 10547,
-            "total_revenue": 7986144.68,
-            "avg_order_value": 4257.01
+            "total_orders": 7571,
+            "total_items_sold": 42050,
+            "total_revenue": 31800596.49,
+            "avg_order_value": 4200.32
         },
         {
             "year_month": "2025-02",
-            "total_orders": 1664,
-            "total_items_sold": 9211,
-            "total_revenue": 6907638.99,
-            "avg_order_value": 4151.23
+            "total_orders": 6785,
+            "total_items_sold": 37271,
+            "total_revenue": 28089319.15,
+            "avg_order_value": 4139.91
         },
         {
             "year_month": "2025-03",
-            "total_orders": 1861,
-            "total_items_sold": 10108,
-            "total_revenue": 7679019.52,
-            "avg_order_value": 4126.29
+            "total_orders": 7358,
+            "total_items_sold": 40196,
+            "total_revenue": 30675866.97,
+            "avg_order_value": 4169.05
         },
         {
             "year_month": "2025-04",
-            "total_orders": 1759,
-            "total_items_sold": 9532,
-            "total_revenue": 7040431.66,
-            "avg_order_value": 4002.52
+            "total_orders": 7155,
+            "total_items_sold": 39152,
+            "total_revenue": 29368385.39,
+            "avg_order_value": 4104.6
         },
         {
             "year_month": "2025-05",
-            "total_orders": 1873,
-            "total_items_sold": 10169,
-            "total_revenue": 7711276.59,
-            "avg_order_value": 4117.07
+            "total_orders": 7473,
+            "total_items_sold": 41116,
+            "total_revenue": 30817913.77,
+            "avg_order_value": 4123.9
         },
         {
             "year_month": "2025-06",
-            "total_orders": 1777,
-            "total_items_sold": 9807,
-            "total_revenue": 7357978.96,
-            "avg_order_value": 4140.67
+            "total_orders": 7240,
+            "total_items_sold": 39969,
+            "total_revenue": 29858931.72,
+            "avg_order_value": 4124.16
         },
         {
             "year_month": "2025-07",
-            "total_orders": 1941,
-            "total_items_sold": 10777,
-            "total_revenue": 8121449.09,
-            "avg_order_value": 4184.16
+            "total_orders": 7522,
+            "total_items_sold": 41244,
+            "total_revenue": 31181064.65,
+            "avg_order_value": 4145.32
         },
         {
             "year_month": "2025-08",
-            "total_orders": 1838,
-            "total_items_sold": 10034,
-            "total_revenue": 7535159.43,
-            "avg_order_value": 4099.65
+            "total_orders": 7478,
+            "total_items_sold": 41392,
+            "total_revenue": 31200609.36,
+            "avg_order_value": 4172.32
         },
         {
             "year_month": "2025-09",
-            "total_orders": 1832,
-            "total_items_sold": 9992,
-            "total_revenue": 7482616.85,
-            "avg_order_value": 4084.4
+            "total_orders": 7217,
+            "total_items_sold": 39887,
+            "total_revenue": 29874551.41,
+            "avg_order_value": 4139.47
         },
         {
             "year_month": "2025-10",
-            "total_orders": 1910,
-            "total_items_sold": 10568,
-            "total_revenue": 7875160.24,
-            "avg_order_value": 4123.12
+            "total_orders": 7566,
+            "total_items_sold": 42044,
+            "total_revenue": 31625327.87,
+            "avg_order_value": 4179.93
         },
         {
             "year_month": "2025-11",
-            "total_orders": 1816,
-            "total_items_sold": 10094,
-            "total_revenue": 7691263.51,
-            "avg_order_value": 4235.28
+            "total_orders": 7189,
+            "total_items_sold": 39796,
+            "total_revenue": 30427346.71,
+            "avg_order_value": 4232.49
         },
         {
             "year_month": "2025-12",
-            "total_orders": 1859,
-            "total_items_sold": 10104,
-            "total_revenue": 7666800.13,
-            "avg_order_value": 4124.15
+            "total_orders": 7476,
+            "total_items_sold": 40754,
+            "total_revenue": 30531570.48,
+            "avg_order_value": 4083.94
         }
     ]
 }

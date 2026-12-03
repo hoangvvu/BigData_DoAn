@@ -1,44 +1,44 @@
 [
     {
         "category": "Sports",
-        "total_orders": 3682,
-        "total_items_sold": 20345,
-        "total_revenue": 15516005.42,
-        "avg_order_value": 4214.02
-    },
-    {
-        "category": "Home & Living",
-        "total_orders": 3696,
-        "total_items_sold": 20246,
-        "total_revenue": 15257233.15,
-        "avg_order_value": 4128.04
-    },
-    {
-        "category": "Beauty",
-        "total_orders": 3709,
-        "total_items_sold": 20216,
-        "total_revenue": 15218810.9,
-        "avg_order_value": 4103.21
+        "total_orders": 14710,
+        "total_items_sold": 81010,
+        "total_revenue": 61438926.01,
+        "avg_order_value": 4176.68
     },
     {
         "category": "Electronics",
-        "total_orders": 3672,
-        "total_items_sold": 20202,
-        "total_revenue": 15182118.19,
-        "avg_order_value": 4134.56
+        "total_orders": 14759,
+        "total_items_sold": 81341,
+        "total_revenue": 61178597.21,
+        "avg_order_value": 4145.17
     },
     {
         "category": "Fashion",
-        "total_orders": 3686,
-        "total_items_sold": 20256,
-        "total_revenue": 15049135.25,
-        "avg_order_value": 4082.78
+        "total_orders": 14749,
+        "total_items_sold": 81430,
+        "total_revenue": 61047747.81,
+        "avg_order_value": 4139.11
+    },
+    {
+        "category": "Beauty",
+        "total_orders": 14647,
+        "total_items_sold": 80503,
+        "total_revenue": 60871345.99,
+        "avg_order_value": 4155.89
     },
     {
         "category": "Books",
-        "total_orders": 3561,
-        "total_items_sold": 19678,
-        "total_revenue": 14831636.74,
-        "avg_order_value": 4165.02
+        "total_orders": 14642,
+        "total_items_sold": 80657,
+        "total_revenue": 60638981.33,
+        "avg_order_value": 4141.44
+    },
+    {
+        "category": "Home & Living",
+        "total_orders": 14523,
+        "total_items_sold": 79930,
+        "total_revenue": 60275885.62,
+        "avg_order_value": 4150.37
     }
 ]

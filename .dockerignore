@@ -1,0 +1,5 @@
+.git
+__pycache__/
+*.pyc
+data/bronze_raw/*.csv
+data/silver_cleaned/*

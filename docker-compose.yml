@@ -1,0 +1,11 @@
+services:
+  bigdata-app:
+    build: .
+    container_name: bigdata_medallion_demo
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+      - ./output_reports:/app/output_reports
+      - ./output_charts:/app/output_charts
+    restart: unless-stopped

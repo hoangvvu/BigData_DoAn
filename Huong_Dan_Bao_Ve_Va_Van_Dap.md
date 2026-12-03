@@ -26,7 +26,7 @@ Tài liệu này giúp 3 thành viên trong nhóm nắm vững kịch bản trì
 
 ### 3. Thành viên 3 (Phụ trách Thực nghiệm Benchmark & Web Dashboard): Trình bày 4 phút cuối
 - **Thao tác Demo trực tiếp:**
-  1. Mở trình duyệt tại **`http://localhost:8080`** (chạy từ `start_dashboard.bat`).
+  1. Mở trình duyệt tại **`http://localhost:8080`** (chạy từ Docker container `docker compose up -d --build`).
   2. Chỉ vào 5 thẻ KPI trên cùng và bảng đối chiếu bản ghi lỗi (gắn nhãn đỏ) vs. bản ghi hợp lệ (gắn nhãn xanh).
   3. Bấm nút **"▶ Chạy lại Pipeline ngay"** trên góc phải màn hình Web để giảng viên thấy hệ thống chạy thực tế và cập nhật số liệu trực tiếp.
   4. Giải thích **3 biểu đồ Thực nghiệm Benchmark**:

@@ -25,7 +25,8 @@ DoAn/
 ├── output_reports/                  # Chứa các file JSON thống kê số liệu trước/sau xử lý & lịch sử Volume
 ├── output_charts/                   # Chứa 3 biểu đồ thực nghiệm độ phân giải cao cho báo cáo
 ├── run_pipeline.py                  # Script chạy tự động toàn bộ pipeline chỉ với 1 lệnh
-├── start_dashboard.bat              # Khởi động nhanh Web Dashboard tại http://localhost:8080
+├── Dockerfile                       # Cấu hình đóng gói Docker Image cho đồ án
+├── docker-compose.yml               # Cấu hình chạy Container & Web Dashboard tại cổng 8080
 ├── requirements.txt                 # Danh sách thư viện Python
 └── README.md                        # Tài liệu hướng dẫn cài đặt và tái lập kết quả
 ```
@@ -42,41 +43,44 @@ DoAn/
 
 ---
 
-## 4. Hướng dẫn cài đặt và chạy (Khả năng tái lập)
+## 4. Hướng dẫn cài đặt và chạy bằng Docker (Khả năng tái lập)
 
-### Bước 1: Cài đặt thư viện
+### Bước 1: Build và khởi chạy toàn bộ Pipeline + Web Dashboard bằng Docker Compose
 ```powershell
 cd "c:\Users\vuvie\Documents\Big data\DoAn"
-py -m pip install -r requirements.txt
+docker compose up -d --build
 ```
+Container `bigdata_medallion_demo` sẽ tự động sinh dữ liệu, chạy làm sạch, chạy thực nghiệm Benchmark và mở Web Dashboard tại:
+- **Địa chỉ Web Dashboard:** `http://localhost:8080`
 
-### Bước 2: Chạy toàn bộ Pipeline (Từ Bước 1 đến Bước 3)
-Chạy mặc định với `200,000` bản ghi để kiểm tra nhanh (mất khoảng 3–5 giây):
+### Bước 2: Chạy lại Pipeline với số lượng bản ghi tùy chọn trên Docker
 ```powershell
-py run_pipeline.py
+# Chạy với 200,000 bản ghi
+docker exec -it bigdata_medallion_demo python run_pipeline.py --rows 200000
+
+# Hoặc chạy tải lớn với 1,000,000 bản ghi
+docker exec -it bigdata_medallion_demo python run_pipeline.py --rows 1000000
 ```
 
-Hoặc chạy thử tải lớn với `1,000,000` bản ghi:
-```powershell
-py run_pipeline.py --rows 1000000
-```
-
-### Bước 3: Chạy riêng lẻ từng phần của từng thành viên (nếu cần)
+### Bước 3: Chạy riêng lẻ từng phần của từng thành viên trong Container (nếu cần)
 ```powershell
 # Thành viên 1: Sinh dữ liệu tầng Bronze
-py src/step1_generate_and_profile.py --rows 500000
+docker exec -it bigdata_medallion_demo python src/step1_generate_and_profile.py --rows 500000
 
 # Thành viên 2: Xử lý làm sạch và lưu xuống tầng Silver & Gold
-py src/step2_spark_processing.py
+docker exec -it bigdata_medallion_demo python src/step2_spark_processing.py
 
 # Thành viên 3: Chạy thực nghiệm Benchmark & xuất biểu đồ PNG
-py src/step3_benchmark_and_charts.py
+docker exec -it bigdata_medallion_demo python src/step3_benchmark_and_charts.py
 ```
 
-### Bước 4: Mở Web Dashboard trình bày kết quả (Mục 5.1 – 5.8 & So sánh Volume)
+### Bước 4: Xem log hoặc dừng Container
 ```powershell
-py src/web_dashboard.py
+# Xem log thực thi trực tiếp
+docker compose logs -f
+
+# Dừng container
+docker compose down
 ```
-Hoặc nháy đúp vào file `start_dashboard.bat`, trình duyệt sẽ tự động mở tại `http://localhost:8080`.
 
 
